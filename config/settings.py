@@ -98,7 +98,7 @@ ASGI_APPLICATION = 'django_app.asgi.application'
 # https://docs.djangoproject.com/en/4.2/ref/settings/#databases
 
 # DATABASE
-USE_SQLITE = False
+USE_SQLITE = True
 
 if USE_SQLITE is True:
     DATABASES = {
@@ -120,7 +120,7 @@ else:
     }
 
 # S3
-USE_S3 = True
+USE_S3 = False
 
 STATIC_ROOT = os.path.join(BASE_DIR, 'static/')
 MEDIA_URL = '/media/'
